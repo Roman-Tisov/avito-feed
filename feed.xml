@@ -69,16 +69,18 @@ ________________________________________________________
 Ключевые слова для поиска: юрист по дду москва, взыскание неустойки дду, суд с застройщиком, защита прав дольщиков, неустойка по фз 214, компенсация за просрочку, приемка квартиры, строительный юрист, иск к застройщику, споры по новостройкам. Работаем с объектами девелоперов: ПИК (П И К), Самолет (Сaмoлет), А101 (А 101), ФСК (Ф С К), Level Group (Левел Групп), Гранель (Грaнeль), Донстрой (Дон-строй). Услуги оказываются жителям городов: Москва, Химки, Мытищи, Подольск, Люберцы, Красногорск, Одинцово, Балашиха, Видное, Реутов, Долгопрудный.
     ]]></Description>
     <Address>Москва</Address>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-1.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-10.jpg</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-2.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-3.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-4.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-5.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-6.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-7.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-8.png</ImageUrls>
-    <ImageUrls>https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-9.png</ImageUrls>
+    <Images>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-1.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-10.jpg"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-2.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-3.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-4.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-5.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-6.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-7.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-8.png"/>
+      <Image url="https://raw.githubusercontent.com/Roman-Tisov/avito-feed/main/images/zastroyshiki-msk-ddu-9.png"/>
+    </Images>
     <ServiceType>Деловые услуги</ServiceType>
     <ServiceSubtype>Юридические услуги</ServiceSubtype>
     <Direction>Представительство в суде</Direction>
